@@ -3,6 +3,11 @@
 import type { Imagem, Projeto } from "../dados/projetos"
 import type { Marco } from "../dados/perfil"
 
+// Os caminhos dos dados começam em /img. No GitHub Pages o site fica em /portfolio/
+function caminho(src: string): string {
+    return import.meta.env.BASE_URL + src.replace(/^\//, "")
+}
+
 function numero(indice: number): string {
     return String(indice + 1).padStart(2, "0")
 }
@@ -19,7 +24,7 @@ function visualImagens(imagens: Imagem[], nome: string): string {
             <div class="project-phones">
                 ${imagens.map((imagem) => `
                     <figure class="phone">
-                        <img src="${imagem.src}" alt="${imagem.alt}" loading="lazy" decoding="async">
+                        <img src="${caminho(imagem.src)}" alt="${imagem.alt}" loading="lazy" decoding="async">
                     </figure>
                 `).join("")}
             </div>
@@ -35,12 +40,12 @@ function visualImagens(imagens: Imagem[], nome: string): string {
             ${telas.map((imagem) => `
                 <figure class="screen">
                     <div class="screen-bar" aria-hidden="true"><span></span><span></span><span></span><small>${nome}</small></div>
-                    <img src="${imagem.src}" alt="${imagem.alt}" loading="lazy" decoding="async">
+                    <img src="${caminho(imagem.src)}" alt="${imagem.alt}" loading="lazy" decoding="async">
                 </figure>
             `).join("")}
             ${aparelhos.map((imagem) => `
                 <figure class="${imagem.formato === "mockup" ? "device-mockup" : "phone device-phone"}">
-                    <img src="${imagem.src}" alt="${imagem.alt}" loading="lazy" decoding="async">
+                    <img src="${caminho(imagem.src)}" alt="${imagem.alt}" loading="lazy" decoding="async">
                 </figure>
             `).join("")}
         </div>
