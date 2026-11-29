@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/portfolio/demo/zelo/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Registre e acompanhe problemas de infraestrutura da sua cidade.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Zelo">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Zelo</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { height: 100%; margin: 0; background: #24272B; }
+    #splash { position: fixed; inset: 0; display: grid; place-items: center; }
+  </style>
+</head>
+<body>
+  <!-- Abertura até o primeiro quadro do Flutter, que repete este logo em SplashView. -->
+  <div id="splash">
+    <svg width="120" height="120" viewBox="0 0 100 100" role="img" aria-label="Zelo, carregando">
+      <path fill="#3D3D39" d="M22 0H78A22 22 0 0 1 100 22V78A22 22 0 0 1 78 100H22A22 22 0 0 1 0 78V22A22 22 0 0 1 22 0Z"/>
+      <path fill="#1C1C1A" d="M22 0H78A22 22 0 0 1 100 22V72H26L74 28H0V22A22 22 0 0 1 22 0Z"/>
+      <circle cx="26" cy="28" r="6" fill="#1C1C1A"/>
+      <path d="M35.5 28H74L26 72H66M0 28H17M83 72H100" fill="none" stroke="#FFF" stroke-width="10.5" stroke-linejoin="round"/>
+      <circle cx="26" cy="28" r="9.5" fill="none" stroke="#FFC400" stroke-width="7.5"/>
+      <circle cx="74" cy="72" r="13.25" fill="#FFF"/>
+    </svg>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      document.getElementById('splash').remove();
+    }, { once: true });
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

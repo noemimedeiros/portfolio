@@ -658,6 +658,30 @@ i{
     }
 }
 
+.project-demo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 2.5rem;
+    text-align: center;
+
+    .btn{
+        padding: 0.7rem 1.4rem;
+        background-color: var(--project-color);
+        color: var(--bg);
+
+        &:hover{
+            background-color: var(--title-color);
+        }
+    }
+    small{
+        max-width: 320px;
+        font-size: 0.8rem;
+        color: var(--subtitle-color);
+    }
+}
+
 .tag{
     padding: 0.3rem 0.8rem;
     border: 1px solid var(--border);
@@ -673,6 +697,7 @@ i{
 .project-visual{
     position: relative;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     height: 100%;

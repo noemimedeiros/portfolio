@@ -52,6 +52,17 @@ function visualImagens(imagens: Imagem[], nome: string): string {
     `
 }
 
+function botaoDemo(demo: NonNullable<Projeto["demo"]>): string {
+    return `
+        <div class="project-demo">
+            <a class="btn" href="${caminho(demo.href)}" target="_blank" rel="noopener">
+                Ver demonstração <span aria-hidden="true">↗</span>
+            </a>
+            ${demo.nota ? `<small>${demo.nota}</small>` : ""}
+        </div>
+    `
+}
+
 export function renderizarProjetos(alvo: HTMLElement, projetos: Projeto[]): void {
     alvo.innerHTML = projetos.map((projeto, indice) => `
         <article class="project" id="projeto-${projeto.id}" data-cor="${projeto.cor}" style="--project-color: ${projeto.cor}">
@@ -77,6 +88,7 @@ export function renderizarProjetos(alvo: HTMLElement, projetos: Projeto[]): void
             </div>
             <div class="project-visual">
                 ${visualImagens(projeto.imagens, projeto.nome)}
+                ${projeto.demo ? botaoDemo(projeto.demo) : ""}
             </div>
         </article>
     `).join("")

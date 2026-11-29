@@ -21,6 +21,11 @@ export interface Projeto {
     stack: string[]
     cor: string
     imagens: Imagem[]
+    // Link para testar o projeto. Sem ele, o card não mostra o botão.
+    demo?: {
+        href: string
+        nota?: string
+    }
 }
 
 export const projetos: Projeto[] = [
@@ -44,6 +49,10 @@ export const projetos: Projeto[] = [
             { src: "/img/zelo/registrar-foto-escuro.webp", alt: "Tela de registrar um problema com foto", formato: "celular" },
             { src: "/img/zelo/votacao-escuro.webp", alt: "Tela de apoio a um problema", formato: "celular" },
         ],
+        demo: {
+            href: "/demo/zelo/",
+            nota: "Dados fictícios. Entre com qualquer e-mail e a senha Teste@12345.",
+        },
     },
     {
         id: "ixoye",
