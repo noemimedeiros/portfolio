@@ -1,0 +1,9 @@
+node_modules
+dist
+
+# Rust: só a pasta de compilação. O src/campo/pkg (o .wasm pronto) vai pro git,
+# assim a hospedagem não precisa ter Rust instalado.
+wasm/target
+
+.DS_Store
+*.log

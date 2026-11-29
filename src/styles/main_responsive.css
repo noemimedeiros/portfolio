@@ -1,0 +1,128 @@
+/* Telas baixas (notebooks): o "Role" encostaria nos botões do topo */
+@media (max-height: 780px){
+    .scroll-hint{
+        display: none;
+    }
+}
+
+@media (max-width: 980px){
+    .site-navbar{
+        width: calc(100% - 30px);
+
+        .navbar-items{
+            display: none;
+        }
+    }
+
+    .about{
+        grid-template-columns: 1fr;
+    }
+    .about-photo{
+        max-width: 420px;
+    }
+
+    .numbers{
+        grid-template-columns: 1fr;
+    }
+    .number{
+        padding: 2rem 0;
+        border-bottom: 1px solid var(--border);
+
+        &:not(:first-child){
+            padding-left: 0;
+            border-left: none;
+        }
+    }
+
+    /* No celular a vitrine deixa de ser horizontal */
+    .projects-track{
+        padding-top: 2.5rem;
+    }
+    .project{
+        /* minmax(0, ...) deixa a coluna encolher abaixo da largura do conteúdo */
+        grid-template-columns: minmax(0, 1fr);
+        min-height: auto;
+    }
+    .project-visual{
+        order: -1;
+        min-height: 0;
+    }
+    .project-phones{
+        min-height: 320px;
+    }
+    .projects-progress{
+        display: none;
+    }
+
+    .experience-grid{
+        grid-template-columns: 1fr;
+    }
+    .skills{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps{
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 3rem;
+    }
+    .step:nth-child(2)::before{
+        display: none;
+    }
+}
+
+@media (max-width: 768px){
+    .hero{
+        /* Compensa o espaço extra embaixo da bolinha, para o título não descer */
+        padding-bottom: calc(140px + 1.5rem);
+
+        /* Bolinha verde em cima do texto */
+        .hero-eyebrow{
+            flex-direction: column;
+            gap: 0.75rem;
+            /* Mais distância do título: a bolinha e o texto sobem, o resto fica no lugar */
+            margin-bottom: 3rem;
+        }
+
+        /* Botões um embaixo do outro, com a mesma largura */
+        .hero-actions{
+            flex-direction: column;
+            align-items: center;
+            align-self: stretch;
+
+            .btn{
+                width: min(100%, 280px);
+            }
+        }
+    }
+    .hero-title{
+        font-weight: 300;
+    }
+
+    .milestone{
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+
+    .skills{
+        grid-template-columns: 1fr;
+    }
+
+    .steps{
+        grid-template-columns: 1fr;
+    }
+    .step::before{
+        display: none;
+    }
+
+    .project-phones .phone{
+        width: 30vw;
+    }
+
+    .contact-link{
+        width: 100%;
+    }
+
+    .site-footer{
+        flex-direction: column;
+    }
+}

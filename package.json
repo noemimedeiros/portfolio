@@ -1,0 +1,19 @@
+{
+  "name": "portfolio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "wasm": "wasm-pack build wasm --target web --release --out-dir ../src/campo/pkg --out-name campo && node -e \"require('fs').rmSync('src/campo/pkg/.gitignore', { force: true })\""
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^8.0.1"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2"
+  }
+}

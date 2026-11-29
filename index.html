@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noemi Medeiros · Desenvolvedora Full-Stack</title>
+    <meta name="description" content="Portfólio de Noemi Medeiros, desenvolvedora full-stack com foco em front-end: interfaces intuitivas, sistemas duradouros.">
+    <meta name="theme-color" content="#0e0e0d">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+    <script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <nav class="site-navbar" aria-label="Principal">
+        <a class="navbar-logo" href="#topo" aria-label="Início">
+            <span class="logo-mark">NM</span>
+        </a>
+        <ul class="navbar-items">
+            <li><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li><a class="nav-link" href="#projetos">Projetos</a></li>
+            <li><a class="nav-link" href="#experiencia">Experiência</a></li>
+            <li><a class="nav-link" href="#processo">Processo</a></li>
+        </ul>
+        <a class="btn button-filled" href="#contato">Vamos conversar</a>
+    </nav>
+
+    <main id="conteudo">
+        <!-- Primeira seção -->
+        <section class="hero" id="topo">
+            <canvas class="hero-field" aria-hidden="true"></canvas>
+            <div class="hero-glow" aria-hidden="true"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow hero-eyebrow">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Desenvolvedora Full-Stack · foco em Front-End
+                </p>
+                <h1 class="hero-title">
+                    <!-- A vírgula fica dentro do <i> para o SplitText não separá-la da palavra -->
+                    Interfaces <i>intuitivas<span class="title-punctuation">,</span></i>
+                    sistemas duradouros.
+                </h1>
+                <p class="hero-subtitle">
+                    Sou Noemi Medeiros. Projeto experiências em que o próximo passo do usuário é sempre
+                    o mais natural, sustentadas por uma arquitetura pensada para evoluir com o negócio.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn button-filled" href="#projetos">Ver projetos</a>
+                    <a class="btn button-outlined" href="#contato">Entrar em contato</a>
+                </div>
+            </div>
+
+            <div class="scroll-hint" aria-hidden="true">
+                <span>Role</span>
+                <span class="scroll-line"></span>
+            </div>
+        </section>
+
+        <!-- Segunda seção -->
+        <section class="manifesto" id="sobre">
+            <div class="about">
+                <figure class="about-photo">
+                    <img src="/img/noemi-sobre.jpg" alt="Foto de Noemi Medeiros" width="800" height="800" loading="lazy" decoding="async">
+                    <figcaption>
+                        <strong>Noemi Medeiros</strong>
+                        <span>Bacharel em Ciência da Computação</span>
+                    </figcaption>
+                </figure>
+                <div class="about-content">
+                    <p class="eyebrow">Sobre mim</p>
+                    <p class="manifesto-text">
+                        Antes da primeira linha de código, eu penso em quem vai usar, em quem vai manter
+                        e em como o sistema vai crescer. Para mim, <i>design</i> não é a camada final:
+                        é a decisão que evita o retrabalho de amanhã.
+                    </p>
+                </div>
+            </div>
+
+            <div class="numbers">
+                <div class="number">
+                    <strong><span class="counter" data-valor="4">0</span><sup>+</sup></strong>
+                    <span>anos desenvolvendo software</span>
+                </div>
+                <div class="number">
+                    <strong><span class="counter" data-valor="2">0</span></strong>
+                    <span>sistemas de gestão pública no dia a dia</span>
+                </div>
+                <div class="number">
+                    <strong><span class="counter" data-valor="3">0</span></strong>
+                    <span>projetos idealizados do zero, do banco à tela</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Terceira seção -->
+        <section class="projects" id="projetos">
+            <div class="section-header projects-header">
+                <p class="eyebrow">Projetos</p>
+                <h2 class="section-title">Do papel ao <i>produto.</i></h2>
+                <p class="section-subtitle">
+                    Nenhum está no ar ainda, mas todos foram pensados por inteiro:
+                    requisitos, banco de dados, back-end, front-end e experiência.
+                </p>
+            </div>
+            <div class="projects-pin">
+                <div class="projects-track"></div>
+                <div class="projects-progress" aria-hidden="true"><span></span></div>
+            </div>
+        </section>
+
+        <!-- Quarta seção -->
+        <section class="timeline">
+            <div class="section-header">
+                <p class="eyebrow">Trajetória</p>
+                <h2 class="section-title">Cada projeto, <i>um degrau.</i></h2>
+                <p class="section-subtitle">
+                    Os mais antigos não mostram o meu teto, mostram de onde eu vim.
+                </p>
+            </div>
+            <ol class="milestones"></ol>
+        </section>
+
+        <!-- Quinta seção -->
+        <section class="experience" id="experiencia">
+            <div class="section-header">
+                <p class="eyebrow">Experiência</p>
+                <h2 class="section-title">Prestcontas</h2>
+                <p class="section-subtitle">
+                    Onde passei mais tempo, trabalhando em sistemas de gestão pública.
+                    As telas são confidenciais, então aqui fica o que eu construí.
+                </p>
+            </div>
+
+            <div class="experience-grid">
+                <article class="system-card">
+                    <div class="confidential" aria-hidden="true">
+                        <span class="redacted r-1"></span>
+                        <span class="redacted r-2"></span>
+                        <span class="redacted r-3"></span>
+                        <span class="redacted r-4"></span>
+                        <span class="confidential-tag">Confidencial</span>
+                    </div>
+                    <h3>Sisconvênios</h3>
+                    <p>Gestão de convênios públicos, do cadastro à prestação de contas.</p>
+                </article>
+                <article class="system-card">
+                    <div class="confidential" aria-hidden="true">
+                        <span class="redacted r-2"></span>
+                        <span class="redacted r-1"></span>
+                        <span class="redacted r-4"></span>
+                        <span class="redacted r-3"></span>
+                        <span class="confidential-tag">Confidencial</span>
+                    </div>
+                    <h3>Sistombamento</h3>
+                    <p>Controle de tombamento e patrimônio público.</p>
+                </article>
+
+                <ul class="skills">
+                    <li class="skill"><strong>Módulos novos</strong><span>Funcionalidades criadas do zero e integradas a sistemas que já existiam.</span></li>
+                    <li class="skill"><strong>CRUDs e APIs</strong><span>Telas de cadastro, consulta e integração entre sistemas.</span></li>
+                    <li class="skill"><strong>Banco de dados</strong><span>Tabelas, functions, procedures e eventos no MySQL.</span></li>
+                    <li class="skill"><strong>Requisitos</strong><span>Levantamento e escrita de requisitos com as áreas de negócio.</span></li>
+                    <li class="skill"><strong>Legado e refatoração</strong><span>Manutenção de código antigo, deixando mais fácil de mexer depois.</span></li>
+                    <li class="skill"><strong>Responsividade</strong><span>Telas que funcionam no celular, no tablet e no computador.</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Sexta seção -->
+        <section class="stack" aria-label="Tecnologias">
+            <div class="marquee marquee-main"></div>
+            <div class="marquee marquee-secondary"></div>
+        </section>
+
+        <!-- Sétima seção -->
+        <section class="process" id="processo">
+            <div class="section-header">
+                <p class="eyebrow">Processo</p>
+                <h2 class="section-title">Como eu <i>trabalho.</i></h2>
+                <p class="section-subtitle">Com Scrum ou Kanban, o caminho é parecido.</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">1</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Entender</h3>
+                        <p class="step-description">Requisitos, regras de negócio e quem vai usar.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-icon">2</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Prototipar</h3>
+                        <p class="step-description">Fluxos no Figma que levam o usuário à ação certa, sem que ele precise pensar.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-icon">3</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Construir</h3>
+                        <p class="step-description">Banco, back e front com tecnologias escolhidas pelo trabalho e pelo prazo.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-icon">4</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Cuidar</h3>
+                        <p class="step-description">Refatorar, medir e evitar o problema antes que ele chegue.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Oitava seção -->
+        <section class="contact" id="contato">
+            <p class="eyebrow">Contato</p>
+            <h2 class="contact-title">Vamos <i>conversar</i> sobre o seu projeto?</h2>
+            <div class="contact-links"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>© <span class="current-year"></span> Noemi Medeiros</span>
+        <span>Feito com TypeScript, GSAP e um pouco de Rust.</span>
+    </footer>
+</body>
+</html>

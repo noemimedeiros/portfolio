@@ -1,0 +1,16 @@
+[package]
+name = "campo"
+version = "0.1.0"
+edition = "2021"
+description = "Campo de partículas do topo do portfólio, compilado para WebAssembly"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+wasm-bindgen = "0.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

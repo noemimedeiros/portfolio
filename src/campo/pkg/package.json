@@ -1,0 +1,16 @@
+{
+  "name": "campo",
+  "type": "module",
+  "description": "Campo de partículas do topo do portfólio, compilado para WebAssembly",
+  "version": "0.1.0",
+  "files": [
+    "campo_bg.wasm",
+    "campo.js",
+    "campo.d.ts"
+  ],
+  "main": "campo.js",
+  "types": "campo.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
