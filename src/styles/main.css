@@ -336,6 +336,9 @@ i{
     color: var(--title-color);
     margin-bottom: 2rem;
     text-wrap: balance;
+    /* Compensação óptica: o "D" pesa à esquerda e o ponto final é leve à direita,
+       então o título parecia deslocado para a esquerda mesmo estando no centro */
+    padding-left: 0.2em;
 
     i{
         letter-spacing: -0.02em;
