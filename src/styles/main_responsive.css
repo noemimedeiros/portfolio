@@ -95,6 +95,7 @@
         }
     }
     .hero-title{
+        font-size: clamp(3rem, 14vw, 4.2rem);
         font-weight: 300;
     }
 

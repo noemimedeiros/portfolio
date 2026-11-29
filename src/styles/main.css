@@ -352,7 +352,7 @@ i{
 .hero-subtitle{
     font-size: clamp(1rem, 1.3vw, 1.2rem);
     color: var(--text-color);
-    max-width: 520px;
+    max-width: 580px;
     text-wrap: balance;
     margin-bottom: 2.5rem;
 }
