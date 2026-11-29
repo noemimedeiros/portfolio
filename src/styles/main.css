@@ -666,6 +666,14 @@ i{
     margin-top: 2.5rem;
     text-align: center;
 
+    .project-links{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+    }
+
+    /* O primeiro botão é o principal; os outros ficam só com a borda */
     .btn{
         padding: 0.7rem 1.4rem;
         background-color: var(--project-color);
@@ -673,6 +681,15 @@ i{
 
         &:hover{
             background-color: var(--title-color);
+        }
+    }
+    .btn:not(:first-child){
+        background-color: transparent;
+        border: 1px solid color-mix(in srgb, var(--project-color) 60%, transparent);
+        color: var(--project-color);
+
+        &:hover{
+            background-color: color-mix(in srgb, var(--project-color) 12%, transparent);
         }
     }
     small{

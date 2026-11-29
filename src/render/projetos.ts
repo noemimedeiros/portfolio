@@ -1,6 +1,6 @@
 // Monta a vitrine de projetos e a trajetória a partir dos dados.
 
-import type { Imagem, Projeto } from "../dados/projetos"
+import type { Imagem, Link, Projeto } from "../dados/projetos"
 import type { Marco } from "../dados/perfil"
 
 // Os caminhos dos dados começam em /img. No GitHub Pages o site fica em /portfolio/
@@ -52,13 +52,22 @@ function visualImagens(imagens: Imagem[], nome: string): string {
     `
 }
 
-function botaoDemo(demo: NonNullable<Projeto["demo"]>): string {
+// Links de fora (https://...) ficam como estão; os do próprio portfólio ganham o /portfolio/
+function endereco(href: string): string {
+    return href.startsWith("http") ? href : caminho(href)
+}
+
+function botoes(links: Link[], nota?: string): string {
     return `
         <div class="project-demo">
-            <a class="btn" href="${caminho(demo.href)}" target="_blank" rel="noopener">
-                Ver demonstração <span aria-hidden="true">↗</span>
-            </a>
-            ${demo.nota ? `<small>${demo.nota}</small>` : ""}
+            <div class="project-links">
+                ${links.map((link) => `
+                    <a class="btn" href="${endereco(link.href)}" target="_blank" rel="noopener">
+                        ${link.rotulo} <span aria-hidden="true">↗</span>
+                    </a>
+                `).join("")}
+            </div>
+            ${nota ? `<small>${nota}</small>` : ""}
         </div>
     `
 }
@@ -88,7 +97,7 @@ export function renderizarProjetos(alvo: HTMLElement, projetos: Projeto[]): void
             </div>
             <div class="project-visual">
                 ${visualImagens(projeto.imagens, projeto.nome)}
-                ${projeto.demo ? botaoDemo(projeto.demo) : ""}
+                ${projeto.links?.length ? botoes(projeto.links, projeto.nota) : ""}
             </div>
         </article>
     `).join("")
