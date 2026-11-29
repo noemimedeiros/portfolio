@@ -341,12 +341,6 @@ i{
         letter-spacing: -0.02em;
         padding-right: 0.08em;
     }
-    .title-punctuation{
-        font-family: var(--font-sans);
-        font-style: normal;
-        font-weight: 200;
-        color: var(--title-color);
-    }
 }
 
 /* A máscara do SplitText corta descendentes (g, p, q) e o itálico. Damos uma folga. */
