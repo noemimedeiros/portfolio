@@ -16,7 +16,6 @@ function elemento<T extends HTMLElement>(seletor: string): T {
 
 function renderizarContato(alvo: HTMLElement): void {
     const links = [
-        { rotulo: "E-mail", href: perfil.email ? `mailto:${perfil.email}` : "", texto: perfil.email },
         { rotulo: "LinkedIn", href: perfil.linkedin, texto: "LinkedIn" },
         { rotulo: "GitHub", href: perfil.github, texto: "GitHub" },
     ].filter((link) => link.href)

@@ -5,7 +5,6 @@ export const perfil = {
     cargo: "Desenvolvedora Full-Stack",
     github: "https://github.com/noemimedeiros",
     linkedin: "https://www.linkedin.com/in/noemi-medeiros",
-    email: "noemimedeiros.acc@gmail.com",
 }
 
 export interface Marco {
