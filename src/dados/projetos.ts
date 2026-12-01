@@ -77,6 +77,10 @@ export const projetos: Projeto[] = [
             { src: "/img/ixoye/desktop.jpg", alt: "Painel do Ixoye Connect no computador", formato: "tela" },
             { src: "/img/ixoye/celular.png", alt: "Página inicial do Ixoye Connect no celular", formato: "mockup" },
         ],
+        links: [
+            { rotulo: "Acessar o sistema", href: "https://ixoyeconnect.cloud/login/" },
+            { rotulo: "Conhecer o Ixoye", href: "https://ixoyeconnect.cloud/" },
+        ],
     },
     {
         id: "magretes",
