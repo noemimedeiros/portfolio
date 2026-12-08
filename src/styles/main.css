@@ -717,10 +717,12 @@ i{
 }
 
 /* Moldura de celular, usada no leque e por cima das telas */
+/* Borda e cantos em %, proporcionais à largura: o celular pequeno no mobile
+   não fica com moldura grossa e redonda demais */
 .phone{
     aspect-ratio: 9 / 19.5;
-    padding: 6px;
-    border-radius: 32px;
+    padding: 2.6%;
+    border-radius: 13% / 6%;
     background-color: #050505;
     border: 1px solid var(--border-strong);
     box-shadow: var(--box-shadow-1);
@@ -731,7 +733,7 @@ i{
         height: 100%;
         object-fit: cover;
         object-position: top;
-        border-radius: 26px;
+        border-radius: 11% / 5%;
     }
 }
 
@@ -819,12 +821,6 @@ i{
     }
     .device-phone{
         width: 23%;
-        padding: 4px;
-        border-radius: 22px;
-
-        img{
-            border-radius: 18px;
-        }
     }
 }
 

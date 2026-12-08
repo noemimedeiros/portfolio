@@ -74,8 +74,8 @@ export const projetos: Projeto[] = [
         stack: ["Python", "Django", "MySQL", "JavaScript", "Vite", "GSAP", "Docker"],
         cor: "#3dbd90",
         imagens: [
-            { src: "/img/ixoye/desktop.jpg", alt: "Painel do Ixoye Connect no computador", formato: "tela" },
-            { src: "/img/ixoye/celular.png", alt: "Página inicial do Ixoye Connect no celular", formato: "mockup" },
+            { src: "/img/ixoye/desktop.png", alt: "Painel do Ixoye Connect no computador", formato: "tela" },
+            { src: "/img/ixoye/celular.webp", alt: "Página inicial do Ixoye Connect no celular", formato: "mockup" },
         ],
         links: [
             { rotulo: "Acessar o sistema", href: "https://ixoyeconnect.cloud/login/" },
