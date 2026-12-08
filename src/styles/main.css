@@ -585,6 +585,47 @@ i{
         font-size: 1.4rem;
         color: var(--project-color);
     }
+
+    .project-meta{
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+    }
+}
+
+/* Link discreto para o repositório, longe dos botões de acesso */
+.project-repo{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--subtitle-color);
+    transition: color 0.3s ease;
+
+    &:hover{
+        color: var(--title-color);
+    }
+}
+
+.icon-github{
+    width: 1em;
+    height: 1em;
+    flex-shrink: 0;
+}
+
+/* Selo de projeto em produção, com o mesmo pontinho verde do topo */
+.project-status{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.8rem 0.3rem 0.65rem;
+    border: 1px solid rgb(126 226 168 / 35%);
+    border-radius: var(--rounded-pill);
+    background-color: rgb(126 226 168 / 8%);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #7ee2a8;
 }
 
 .project-name{
@@ -630,6 +671,17 @@ i{
         height: 6px;
         border-radius: 50%;
         background-color: var(--project-color);
+    }
+
+    /* Projeto no ar: o primeiro destaque (em produção, com clientes) ganha mais peso */
+    &.has-status .highlight:first-child{
+        color: var(--title-color);
+        font-weight: 400;
+    }
+    &.has-status .highlight:first-child::before{
+        background-color: #7ee2a8;
+        animation: pulse 2.4s ease-in-out infinite;
+        box-shadow: 0 0 0 3px rgb(126 226 168 / 20%);
     }
 }
 
@@ -717,11 +769,12 @@ i{
 }
 
 /* Moldura de celular, usada no leque e por cima das telas */
-/* Borda e cantos em %, proporcionais à largura: o celular pequeno no mobile
-   não fica com moldura grossa e redonda demais */
+/* Cantos em %, proporcionais ao próprio celular. A borda fica em px:
+   padding em % é calculado sobre o elemento pai e engrossava a moldura no computador */
 .phone{
+    position: relative;
     aspect-ratio: 9 / 19.5;
-    padding: 2.6%;
+    padding: 6px;
     border-radius: 13% / 6%;
     background-color: #050505;
     border: 1px solid var(--border-strong);
@@ -734,6 +787,20 @@ i{
         object-fit: cover;
         object-position: top;
         border-radius: 11% / 5%;
+    }
+
+    /* Câmera: pontinho preto no topo da tela, proporcional ao celular */
+    &::after{
+        content: "";
+        position: absolute;
+        top: 2.2%;
+        left: 50%;
+        width: 5%;
+        aspect-ratio: 1;
+        translate: -50% 0;
+        border-radius: 50%;
+        background-color: #050505;
+        box-shadow: 0 0 0 1px rgb(255 255 255 / 6%);
     }
 }
 
@@ -821,6 +888,7 @@ i{
     }
     .device-phone{
         width: 23%;
+        padding: 4px;
     }
 }
 
@@ -1217,6 +1285,14 @@ i{
     border-top: 1px solid var(--border);
     font-size: 0.85rem;
     color: var(--subtitle-color);
+
+    .footer-link{
+        transition: color 0.3s ease;
+
+        &:hover{
+            color: var(--primary-color);
+        }
+    }
 }
 
 @media (prefers-reduced-motion: reduce){

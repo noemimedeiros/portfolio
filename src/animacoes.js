@@ -137,8 +137,9 @@ function segundaSecao() {
         ease: "none",
         scrollTrigger: {
             trigger: ".manifesto-text",
-            start: "top 80%",
-            end: "bottom 45%",
+            // Termina de acender quando o texto inteiro já está à vista
+            start: "top 70%",
+            end: "bottom 80%",
             scrub: true,
         },
     });

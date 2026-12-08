@@ -119,6 +119,12 @@
         width: 30vw;
     }
 
+    /* Celulares pequenos: moldura mais fina */
+    .phone,
+    .project-screens .device-phone{
+        padding: 3px;
+    }
+
     .contact-link{
         width: 100%;
     }

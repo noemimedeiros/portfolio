@@ -14,6 +14,8 @@ export interface Projeto {
     id: string
     nome: string
     periodo: string
+    // Selo ao lado do período, com o pontinho verde (ex.: "No ar")
+    status?: string
     contexto: string
     resumo: string
     papel: string[]
@@ -23,6 +25,8 @@ export interface Projeto {
     imagens: Imagem[]
     // Botões do card (demonstração, site...). Sem links, o card não mostra botões.
     links?: Link[]
+    // Repositório público: aparece discreto no topo do card, com o ícone do GitHub
+    repositorio?: Link
     nota?: string
 }
 
@@ -56,16 +60,19 @@ export const projetos: Projeto[] = [
             { rotulo: "Ver demonstração", href: "/demo/zelo/" },
             { rotulo: "Ver site", href: "https://noemimedeiros.github.io/zelo_website/" },
         ],
+        repositorio: { rotulo: "Código do site", href: "https://github.com/noemimedeiros/zelo_website" },
         nota: "Na demonstração, os dados são fictícios. Entre com qualquer e-mail e a senha Teste@12345.",
     },
     {
         id: "ixoye",
         nome: "Ixoye Connect",
         periodo: "2024 — hoje",
+        status: "No ar",
         contexto: "Projeto autoral e TCC",
         resumo: "Sistema de gestão e comunicação para igrejas. Um PWA que reúne membros, departamentos, eventos, escalas, conteúdos, contribuições e relatórios num só lugar.",
         papel: ["Idealização", "Requisitos", "Modelagem do banco", "Back-end", "Front-end", "UI/UX"],
         destaques: [
+            "Já atende os primeiros clientes locais",
             "Gestão de membros, departamentos, eventos e escalas",
             "Notificações push e instalação como app (PWA)",
             "Ambiente com Docker: Django, MySQL e Vite",
@@ -120,5 +127,6 @@ export const projetos: Projeto[] = [
             { src: "/img/zecafes/fazer-pedido.png", alt: "Protótipo da tela de fazer pedido do ZéCafés", formato: "tela" },
             { src: "/img/zecafes/tela-barista.png", alt: "Protótipo da tela de pedidos do barista no ZéCafés", formato: "tela" },
         ],
+        repositorio: { rotulo: "Código", href: "https://github.com/noemimedeiros/ZeCafes" },
     },
 ]
